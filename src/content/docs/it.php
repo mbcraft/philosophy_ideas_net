@@ -29,16 +29,16 @@ ob_start();
         <li>Cerimonie - versione 1.6 (<a href="/downloads/cerimonie.html">VISUALIZZA</a> - <a href=
         "/downloads/cerimonie.html" download>DOWNLOAD 
         [HTML]</a>)</li>
-        <li>Logo standard per le form di feedback da posizionare nel footer
+        <!--<li>Logo standard per le form di feedback da posizionare nel footer
         della pagina iniziale dei sito internet (<a href="/downloads/feedback_form_standard_logo.svg" download>DOWNLOAD
          [SVG]</a>) (<a href="/downloads/feedback_form_standard_logo.png" download>DOWNLOAD  [PNG]</a>)</li>
         <li>Simboli alternativi grezzi per i caratteri esadecimali (<a href="/downloads/rough_hexadecimal_alternate_symbols.zip"
-        download="">DOWNLOAD  [ZIP]</a>)</li>
+        download="">DOWNLOAD  [ZIP]</a>)</li>-->
         <li>Tecnica di gestione del sogno - R.C.D.O. (<a href="/downloads/tecnica_gestione_sogno.html">VISUALIZZA</a> - <a href="/downloads/tecnica_gestione_sogno.html" download>DOWNLOAD</a>)</li>
         <li>Guida alla raccolta di rifiuti in zone urbane e extraurbane -
         Versione 2.0 (<a href="/downloads/litterpicking_guidelines_2_0_ita.pdf" download>DOWNLOAD  [PDF]</a>) (<a href="/downloads/litterpicking_guidelines_2_0_ita.odt" download>DOWNLOAD  [ODT]</a>)</li>
-        <li>Introduzione alla meditazione - versione 2.1 (<a href="/downloads/introduzione_alla_meditazione.html">VISUALIZZA</a> -
-        <a href="/downloads/introduzione_alla_meditazione.html" download>DOWNLOAD  [HTML]</a>)</li>
+        <!--<li>Introduzione alla meditazione - versione 2.1 (<a href="/downloads/introduzione_alla_meditazione.html">VISUALIZZA</a> -
+        <a href="/downloads/introduzione_alla_meditazione.html" download>DOWNLOAD  [HTML]</a>)</li>-->
         <li>Giochi all'aperto - Versione 1.3 (<a href="/downloads/giochi_all_aperto.html">VISUALIZZA</a> - <a href="/downloads/giochi_all_aperto.html" download="">DOWNLOAD  [HTML]</a>)</li>
         <li>Concept per un carro raccolta elettrico (<a href="/downloads/concept_carro_raccolta_elettrico.html">VISUALIZZA</a> -
         <a href="/downloads/concept_carro_raccolta_elettrico.html"
@@ -82,6 +82,7 @@ ob_start();
         - <a href="/downloads/deposito_condiviso_attrezzi_e_strumenti.html"
         download="">DOWNLOAD</a>)</li>
         <li>Analisi dei sistemi di trasporto pubblici e possibile soluzione per migliorarne l'utilizzo - Versione 1.0 (<a href="/downloads/analisi_sistemi_trasporto.html">VISUALIZZA</a> - <a href="/downloads/analisi_sistemi_trasporto.html" download="">DOWNLOAD</a>)</li>
+        <li>Sulle atrocit&agrave; attuali - connessioni filosofiche - Versione 1.1 (<a href="/downloads/sulle_atrocita_attuali_connessioni_filosofiche.html">VISUALIZZA</a> - <a href="/downloads/sulle_atrocita_attuali_connessioni_filosofiche.html" download="">DOWNLOAD</a>)</li>
     </ul>
     <hr />
     <ul>

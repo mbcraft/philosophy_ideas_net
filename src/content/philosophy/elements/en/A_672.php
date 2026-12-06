@@ -1,0 +1,1 @@
+A_672 - As a general rule, trees promote well-being; for this reason, we should have as many of them planted as possible.

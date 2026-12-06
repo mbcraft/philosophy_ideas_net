@@ -1,0 +1,1 @@
+A_671 - Instead of making coffins entirely out of wood, it would be possible to use just a chipboard base and attach the deceased's clothing to it with hot glue to prevent slipping. The rest of the coffin could be made simply of cardboard. By using low-quality wood for the base and cardboard for the rest of the coffin in this way, wood—and consequently trees—would be saved.

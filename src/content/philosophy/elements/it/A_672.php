@@ -1,0 +1,1 @@
+A_672 - In generale vale la regola che gli alberi sono benessere, quindi per questo motivo bisognerebbe farne piantumare il pi&ugrave; possibile.
