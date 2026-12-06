@@ -3,13 +3,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://www.philosophy-ideas.net/it/index.php</loc>
-		<lastmod>2026-09-05</lastmod>
+		<lastmod>2026-10-03</lastmod>
 		<changefreq>yearly</changefreq>
 		<priority>0.1</priority>
 	</url>
 	<url>
 		<loc>https://www.philosophy-ideas.net/en/index.php</loc>
-		<lastmod>2026-09-05</lastmod>
+		<lastmod>2026-10-03</lastmod>
 		<changefreq>yearly</changefreq>
 		<priority>0.1</priority>
 	</url>
@@ -39,13 +39,13 @@
 	</url>
 	<url>
 		<loc>https://www.philosophy-ideas.net/it/docs.php</loc>
-		<lastmod>2026-08-16</lastmod>
+		<lastmod>2026-10-03</lastmod>
 		<changefreq>yearly</changefreq>
 		<priority>0.1</priority>
 	</url>
 	<url>
 		<loc>https://www.philosophy-ideas.net/en/docs.php</loc>
-		<lastmod>2026-08-16</lastmod>
+		<lastmod>2026-10-03</lastmod>
 		<changefreq>yearly</changefreq>
 		<priority>0.1</priority>
 	</url>
@@ -8254,6 +8254,66 @@
 	<url>
 		<loc>https://www.philosophy-ideas.net/en/philosophy/A_672.php</loc>
 		<lastmod>2026-10-03</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/it/philosophy/A_673.php</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/en/philosophy/A_673.php</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/it/philosophy/A_674.php</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/en/philosophy/A_674.php</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/it/philosophy/A_675.php</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/en/philosophy/A_675.php</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/it/philosophy/A_676.php</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/en/philosophy/A_676.php</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/it/philosophy/A_677.php</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>yearly</changefreq>
+		<priority>0.1</priority>
+	</url>
+	<url>
+		<loc>https://www.philosophy-ideas.net/en/philosophy/A_677.php</loc>
+		<lastmod>2026-12-06</lastmod>
 		<changefreq>yearly</changefreq>
 		<priority>0.1</priority>
 	</url>
